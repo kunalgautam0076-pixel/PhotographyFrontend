@@ -1,0 +1,51 @@
+/* Main wrapper */
+.app {
+  font-family: Inter, Arial, sans-serif;
+  background: #ffffff;
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+/* Layout area */
+.main {
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 500px;
+background-image: url(https://static.vecteezy.com/system/resources/thumbnails/046/896/923/small/camera-lying-on-a-wooden-plain-surface-on-beautiful-background-top-view-photo.jpg);
+
+
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 50px 16px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #475569;
+  margin: 0;
+}
+
+/* Section title (if used) */
+.sectionTitle {
+  font-size: 1.4rem;
+  margin: 30px 0 15px 0;
+  font-weight: 600;
+}
+
+/* Footer */
+.footer {
+  margin-top: 50px;
+  padding: 20px 0;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
